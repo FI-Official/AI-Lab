@@ -38,7 +38,7 @@ Bisa juga dijalankan di Linux/macOS/Windows selama ada Node.js >= 18.
 ```sh
 pkg update && pkg upgrade
 pkg install nodejs unzip git
-git clone https://github.com/USERNAME/ai-lab.git
+git clone https://github.com/FI-Official/AI-Lab.git
 cd ai-lab
 sh start.sh          # atau: node server.js
 ```
