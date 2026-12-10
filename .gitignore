@@ -1,0 +1,14 @@
+# Data pribadi: API key, riwayat chat, memory, cache suara. JANGAN pernah di-commit.
+data/
+# Logo merek pihak ketiga dan berkas uji pribadi (taruh sendiri secara lokal)
+logo/*
+!logo/README.txt
+public/logos/*
+!public/logos/README.txt
+scan/*
+!scan/README.txt
+# Lain-lain
+node_modules/
+*.log
+.env
+.DS_Store
